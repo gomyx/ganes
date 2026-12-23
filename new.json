@@ -1,0 +1,1 @@
+{"plugins": ["auth", "metrics", "log"], "app": "ganes", "db": {"password": "another-sample", "host": "db.internal"}, "server": {"port": "8080", "workers": 4}}

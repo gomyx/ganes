@@ -1,0 +1,1 @@
+{"app": "ganes", "server": {"port": 8080, "debug": true}, "db": {"host": "localhost", "password": "sample-only"}, "plugins": ["auth", "log"]}

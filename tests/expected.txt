@@ -1,0 +1,8 @@
+~ db.host: "localhost" -> "db.internal"
+~ db.password: "***" -> "***"
+~ plugins[1]: "log" -> "metrics"
++ plugins[2] = "log"
+- server.debug = true
+~ server.port: 8080 -> "8080"
++ server.workers = 4
+2 added, 1 removed, 4 changed
